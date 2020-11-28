@@ -1,25 +1,8 @@
 ## Contents
-### Pet Diary <br>
+### 3D Solar System <br>
 ```
-For recording pets' condition as video or picture
-For leaving a vaccination record 
-```
-### Chart of Weight <br>
-```
-For showing pets' weight changes in a chart form
-```
-### Community System 
-```
-Community for sharing information of companion animals
-```
-### Map <br>
-```
-For helping users to find animal hospitals around users represented by a map 
-```
-
-## Targeting Consumer
-```
-People who living with companion animal(s)
+For student to study solar system
+For teacher to teach solar earth science
 ```
 
 ## Key features
