@@ -19,5 +19,5 @@
 
 ## Ⅳ. Epilogue
 ### 1. Demo Video
-[![GP_termproject](https://user-images.githubusercontent.com/65820741/100520707-9a896e80-31e2-11eb-87bf-29c63e691cdb.png")](https://youtu.be/VgE7SY3GLOM)
+[![GP_termproject](https://user-images.githubusercontent.com/65820741/100520707-9a896e80-31e2-11eb-87bf-29c63e691cdb.png)](https://youtu.be/VgE7SY3GLOM)
 
