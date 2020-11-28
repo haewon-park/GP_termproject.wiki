@@ -18,7 +18,7 @@ For teacher to teach solar earth science
 
 ## Member Roles
 | 장정익 | 박해원 | 이소영 |
-| :---- | :---- | :---- | :---- |
+| :---- | :---- | :---- |
 | Presentation   | Wiki    | PPT |
 | Design | Design | Design |
 | Implement | Implement | Implement |
